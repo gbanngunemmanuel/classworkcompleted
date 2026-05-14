@@ -1,0 +1,347 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.pz{
+    font-size: 30px;
+    /* padding-left: 10px; */
+}
+nav{
+    background-color: rgb(3, 3, 24);
+    width: auto;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    align-items: center;
+    padding: 10px 80px;
+}
+.nav-items{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 25px;
+}
+.nav-items a{
+    text-decoration: none;
+    color: white;
+    
+}
+.nav-items a:hover{
+    background-color:brown;
+    transition: ease-in 10sec;
+}
+#logo{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+#btn1{
+    background-color: rgb(242, 61, 61);
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 10px;
+}
+#btn1:hover{
+    background-color: rgb(96, 54, 251);
+    transition:ease-in 10sec ;
+}
+.fisrt-section{
+    
+    background-image: url(./images/board\ room\ 3.jfif);
+    height:650px;
+    width:1600px;
+    /* background-color: rgba(0, 0, 0, 0.9); */
+    opacity: 90%;
+}
+.second-section{
+    color: white;
+    text-align: center;
+    position: relative;
+    top: 200px;
+}
+h3{
+    color: white;
+    font-size: 70px;
+    border-color: rgb(241, 241, 244);
+    font-weight: bolder;
+}
+.para1{
+color: white;
+font-weight: bolder;
+font-size: large;
+}
+#btn-2{
+    background-color: rgb(233, 31, 31);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+    position: relative;
+    top: 20px;
+}
+#btn-2:hover{
+    background-color: rgb(52, 52, 231);
+}
+.third-section{
+    height:200px ;
+    width: 1600px;
+    display: flex;
+    justify-content: center;
+    
+    gap: 250px;
+    margin-top: 150px;
+    padding: 0px 80px;
+    
+}
+#crownlogo{
+    width: 35px;
+    height: 35px;
+}
+.card1{
+    text-align: center;
+}
+h4{
+    color: rgb(45, 45, 240);
+    font-weight: bolder;
+    font-size: 25px;
+}
+.card-1-para {
+    color: rgb(22, 22, 75);
+    font-weight: bold;
+}
+
+.card2{
+    text-align: center;
+}
+
+#shield-logo{
+    width: 35px;
+    height: 35px;
+}
+.card-2-para{
+    color: rgb(22, 22, 75);
+    font-weight: bold;
+}
+.card3{
+    text-align: center;
+}
+#brief-case-logo{
+    width: 35px;
+    height: 35px;
+}
+.card-3-para{
+    color: rgb(22, 22, 75);
+    font-weight: bold;
+}
+
+#btn-3{
+    background-color:white;
+    border-color: rgb(240, 13, 13);
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    position: relative;
+    left: 710px;
+    bottom: 50px;
+    font-size: small;
+    color: red;
+
+}
+#btn-3:hover{
+    background-color: rgb(52, 231, 210);
+    
+}
+
+.fourth-section{
+    
+    text-align: center;
+    background-color: rgb(168, 168, 244);
+    height: 550px;
+    
+}
+.fifth-section{
+    display: flex;
+    justify-content: space-between;
+     height:200px ;
+    width: 1600px;
+    display: flex;
+    justify-content: center;
+    background-color: ;
+    gap: 50px;
+    margin-top: 50px;
+    padding: 0px 80px;
+    
+}
+.para-2{
+    font-size: 20px;
+    color:darkgoldenrod;
+    padding: 15px;
+}
+.para-3{
+    font-size: 40px;
+    color: white;
+}
+.card-4, .card-5, .card-6{
+    height: 350px;
+    width: 250px;
+    background-color: rgb(155, 155, 248);
+    border-radius: 15px;
+    padding-top: 25px;
+}
+.a{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: white;
+    position: relative;
+    left: 35%;
+    overflow: hidden;
+
+}
+
+.headshot{
+    height: 80px;
+    width:  80px;
+}
+.card-4-para, .card-5-para, .card-6-para{
+    color: white;
+    margin-top: 10px;
+    line-height: 1;
+    text-align:left;
+    margin-left: 35px;
+    margin-right: 35px;
+    margin-bottom: 25px;
+    
+}
+.card-4-quote1{
+    text-align: left;
+    margin-left: 35px;
+    font-size: 15px;
+    color: white;
+}
+.card-4-quote2{
+    text-align: left;
+    margin-left: 35px;
+    font-size: 15px;
+    color: rgb(238, 50, 50);
+}
+.card-5-quote1{
+    text-align: left;
+    margin-left: 35px;
+    font-size: 15px;
+    color: white;
+}
+.card-5-quote2{
+    text-align: left;
+    margin-left: 35px;
+    font-size: 15px;
+    color: rgb(238, 50, 50);
+}
+.card-6-quote1{
+    text-align: left;
+    margin-left: 35px;
+    font-size: 15px;
+    color: white;
+}
+.card-6-quote2{
+    text-align: left;
+    margin-left: 35px;
+    font-size: 15px;
+    color: rgb(238, 50, 50);
+}
+.sixth-section{
+    
+    text-align: center;
+    background-color: rgb(12, 12, 35);
+    height: 250px;}
+
+    .seventh-section{
+    display: flex;
+    text-align: left;
+    height:200px ;
+    width: 1600px;
+    justify-content: space-around;
+   color: white;
+   
+
+   
+}
+.footer-logo{
+    width: 15px;
+    height: 15px;
+    
+}
+.footer-logo-text{
+    font-size: 20px;
+    
+}
+
+.footer-items { 
+    color: white;
+    list-style: none;
+    
+    
+}
+.footer-items a{
+    text-decoration: none;
+    color: white;
+    line-height: 2;
+    
+}
+.footer-items a:hover{
+    background-color:green;
+}
+.card-7, .card-8, .card-9, .card-10, .card-11{
+    margin-top: 15px;
+    font-size: 10px;
+}
+
+.card-7-para, .card-8-para, .card-9-para, .card-10-para, .card-11-para{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.footer-btn{
+    background-color: rgb(55, 53, 53);
+    font-size: 15px;
+    border: none;
+   padding: 5px;
+   margin-top: 10px;
+   color: white;
+}
+.footer-btn:hover{
+    background-color: blue;
+}
+.socials{
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 10px;
+}
+.socialimage{
+    height: 25px;
+    width: 25px;
+}
+.socialwrap{
+    overflow: hidden;
+    height: 25px;
+    width: 25px;
+    background-color: white;
+    border-radius: 50%;
+}
+.socialwrap:hover{
+    
+    cursor: pointer;
+}
+hr{
+    border-color: white;
+}
+.footnote{
+    color: white;
+    text-align: left;
+    position: relative;
+    left: 80px;
+}
